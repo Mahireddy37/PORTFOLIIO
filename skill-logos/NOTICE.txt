@@ -1,0 +1,2 @@
+Devicon 2.18.0: original brand SVGs (https://github.com/devicons/devicon). Simple Icons 11.15.0: Microsoft Excel glyph, brand green (https://github.com/simple-icons/simple-icons). React Icons 5.4.0: Lucide and Tabler concept icons, color-styled (https://github.com/react-icons/react-icons). Brand marks belong to their respective owners.
+Render logo from Simple Icons 11.15.0. Supabase, Ollama and VS Code from Devicon 2.18.0.
