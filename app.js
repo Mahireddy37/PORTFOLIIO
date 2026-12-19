@@ -47,7 +47,7 @@ const dialog=byId("case-dialog");
 document.querySelectorAll(".case-btn").forEach(b=>b.addEventListener("click",()=>{const p=projects[Number(b.dataset.case)];byId("case-content").innerHTML='<div class="status">'+esc(p.status)+'</div><h2>'+esc(p.name)+'</h2><div class="case-flow">'+flow(p.flow)+'</div><div class="tags">'+tags(p.tags)+'</div><h3>Technology stack</h3>'+stackDetails(p.stack)+'<h3>The problem</h3><p>'+esc(p.problem)+'</p><h3>My approach</h3><p>'+esc(p.solution)+'</p><h3>My contributions</h3><p>'+esc(p.role)+'</p><h3>Project status</h3><p class="case-note">'+esc(p.result)+'</p>';dialog.showModal();}));
 byId("case-close").addEventListener("click",()=>dialog.close());dialog.addEventListener("click",e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
 function applyTheme(t){document.documentElement.dataset.theme=t;byId("theme").textContent=t==="dark"?"☀":"☾";byId("theme").setAttribute("aria-label","Switch to "+(t==="dark"?"light":"dark")+" theme");try{localStorage.setItem("mr-theme",t)}catch{}}
-try{applyTheme(localStorage.getItem("mr-theme")||"dark")}catch{applyTheme("dark")}
+try{applyTheme(localStorage.getItem("mr-theme")||"light")}catch{applyTheme("light")}
 byId("theme").addEventListener("click",()=>applyTheme(document.documentElement.dataset.theme==="dark"?"light":"dark"));
 byId("menu").addEventListener("click",()=>{const open=byId("navlinks").classList.toggle("open");byId("menu").setAttribute("aria-expanded",String(open));});
 document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>{byId("navlinks").classList.remove("open");byId("menu").setAttribute("aria-expanded","false");}));
